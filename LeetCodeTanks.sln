@@ -155,6 +155,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinimumPathSum", "MinimumPa
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClimbingStairs", "ClimbingStairs\ClimbingStairs.csproj", "{A021D281-73C3-47EA-939D-AE78F71A756B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EditDistance", "EditDistance\EditDistance.csproj", "{458E10A6-44D0-46E8-A2F5-2031C53F99B9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -467,6 +469,10 @@ Global
 		{A021D281-73C3-47EA-939D-AE78F71A756B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A021D281-73C3-47EA-939D-AE78F71A756B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A021D281-73C3-47EA-939D-AE78F71A756B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{458E10A6-44D0-46E8-A2F5-2031C53F99B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{458E10A6-44D0-46E8-A2F5-2031C53F99B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{458E10A6-44D0-46E8-A2F5-2031C53F99B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{458E10A6-44D0-46E8-A2F5-2031C53F99B9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
