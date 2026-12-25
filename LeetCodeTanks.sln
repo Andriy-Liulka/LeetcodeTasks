@@ -121,8 +121,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextPermutation", "NextPerm
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LongestValidParentheses", "LongestValidParentheses\LongestValidParentheses.csproj", "{B6934012-9822-4926-B4D5-C93D44E65987}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SearchInRotatedSortedArray", " SearchInRotatedSortedArray\SearchInRotatedSortedArray.csproj", "{73C68C18-D8B1-463B-8B64-7CCFEED1BBD2}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiameterOfBinaryTree", "DiameterOfBinaryTree\DiameterOfBinaryTree.csproj", "{367761FF-386F-423D-AB5A-C3B39FE4269A}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CombinationSum", "CombinationSum\CombinationSum.csproj", "{55DC5DC7-5B98-4756-94F7-7EBA4886BB8B}"
@@ -158,6 +156,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EditDistance", "EditDistance\EditDistance.csproj", "{458E10A6-44D0-46E8-A2F5-2031C53F99B9}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SearchA2DMatrix", "SearchA2DMatrix\SearchA2DMatrix.csproj", "{64BC8DEC-E8EB-49A0-96A8-0B5424B8BEA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SearchInRotatedSortedArray", "SearchInRotatedSortedArray\SearchInRotatedSortedArray.csproj", "{59BC9112-BEB3-44E4-B5F8-C4220D89A7B0}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -403,10 +403,6 @@ Global
 		{B6934012-9822-4926-B4D5-C93D44E65987}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B6934012-9822-4926-B4D5-C93D44E65987}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B6934012-9822-4926-B4D5-C93D44E65987}.Release|Any CPU.Build.0 = Release|Any CPU
-		{73C68C18-D8B1-463B-8B64-7CCFEED1BBD2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{73C68C18-D8B1-463B-8B64-7CCFEED1BBD2}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{73C68C18-D8B1-463B-8B64-7CCFEED1BBD2}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{73C68C18-D8B1-463B-8B64-7CCFEED1BBD2}.Release|Any CPU.Build.0 = Release|Any CPU
 		{367761FF-386F-423D-AB5A-C3B39FE4269A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{367761FF-386F-423D-AB5A-C3B39FE4269A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{367761FF-386F-423D-AB5A-C3B39FE4269A}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -479,6 +475,10 @@ Global
 		{458E10A6-44D0-46E8-A2F5-2031C53F99B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{458E10A6-44D0-46E8-A2F5-2031C53F99B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{458E10A6-44D0-46E8-A2F5-2031C53F99B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59BC9112-BEB3-44E4-B5F8-C4220D89A7B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59BC9112-BEB3-44E4-B5F8-C4220D89A7B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59BC9112-BEB3-44E4-B5F8-C4220D89A7B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59BC9112-BEB3-44E4-B5F8-C4220D89A7B0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
